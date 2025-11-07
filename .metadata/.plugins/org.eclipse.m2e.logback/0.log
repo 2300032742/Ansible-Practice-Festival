@@ -1,0 +1,30 @@
+2025-11-07 10:52:55,748 [Worker-7: Loading available Gradle versions] INFO  o.e.b.c.i.u.g.PublishedGradleVersions - Gradle version information cache is not available. Remote download required.
+2025-11-07 10:53:36,201 [Worker-13: Importing Maven projects] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example.practice:Festivalapi-SpringBoot:0.0.1-SNAPSHOT @ D:\ansible_practice\Ansible-Demo1\Festivalapi-SpringBoot\pom.xml.
+2025-11-07 10:53:39,500 [Worker-13: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Festivalapi-SpringBoot/src/main/java
+2025-11-07 10:53:39,501 [Worker-13: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/main/resources
+2025-11-07 10:53:39,517 [Worker-13: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/main/resources
+2025-11-07 10:53:39,532 [Worker-13: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Festivalapi-SpringBoot/src/test/java
+2025-11-07 10:53:39,534 [Worker-13: Importing Maven projects] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/test/resources
+2025-11-07 10:53:42,623 [Worker-13: Importing Maven projects] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Imported and configured 1 project(s) in 9 sec
+2025-11-07 10:53:42,864 [Worker-16: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-11-07 10:53:44,602 [Worker-16: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example.practice:Festivalapi-SpringBoot:0.0.1-SNAPSHOT @ D:\ansible_practice\Ansible-Demo1\Festivalapi-SpringBoot\pom.xml.
+2025-11-07 10:53:47,703 [Worker-16: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Festivalapi-SpringBoot/src/main/java
+2025-11-07 10:53:47,705 [Worker-16: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/main/resources
+2025-11-07 10:53:47,707 [Worker-16: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/main/resources
+2025-11-07 10:53:47,708 [Worker-16: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Festivalapi-SpringBoot/src/test/java
+2025-11-07 10:53:47,710 [Worker-16: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/test/resources
+2025-11-07 10:53:48,967 [Worker-16: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 4.00 sec, update config takes 1.00 sec 
+2025-11-07 10:53:50,813 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-07 10:53:50,852 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-11-07 10:53:50,864 [Worker-7: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ansible_practice\Ansible-Demo1\Festivalapi-SpringBoot\src\test\resources
+2025-11-07 10:54:58,225 [Worker-5: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update started
+2025-11-07 10:54:58,957 [Worker-5: Updating Maven Project] INFO  o.e.m.c.i.l.LifecycleMappingFactory - Using org.eclipse.m2e.jdt.JarLifecycleMapping lifecycle mapping for MavenProject: com.example.practice:Festivalapi-SpringBoot:0.0.1-SNAPSHOT @ D:\ansible_practice\Ansible-Demo1\Festivalapi-SpringBoot\pom.xml.
+2025-11-07 10:55:00,791 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Festivalapi-SpringBoot/src/main/java
+2025-11-07 10:55:00,792 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/main/resources
+2025-11-07 10:55:00,794 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/main/resources
+2025-11-07 10:55:00,797 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding source folder /Festivalapi-SpringBoot/src/test/java
+2025-11-07 10:55:00,797 [Worker-5: Updating Maven Project] INFO  o.e.m.j.i.AbstractJavaProjectConfigurator - Adding resource folder /Festivalapi-SpringBoot/src/test/resources
+2025-11-07 10:55:01,635 [Worker-5: Updating Maven Project] INFO  o.e.m.c.i.p.ProjectConfigurationManager - Update completed for 1 poms: local refresh takes 0.00 sec, refresh facades takes 2.00 sec, update config takes 0.00 sec 
+2025-11-07 10:55:02,663 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 1 resource from src\main\resources to target\classes
+2025-11-07 10:55:02,713 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - Copying 0 resource from src\main\resources to target\classes
+2025-11-07 10:55:02,724 [Worker-38: Building] INFO  o.a.m.s.f.DefaultMavenResourcesFiltering - skip non existing resourceDirectory D:\ansible_practice\Ansible-Demo1\Festivalapi-SpringBoot\src\test\resources
